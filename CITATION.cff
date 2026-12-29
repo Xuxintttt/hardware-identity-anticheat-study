@@ -4,7 +4,7 @@ title: "从八大身份识别码到黑箱反作弊"
 authors:
   - name: "Xuxintttt"
     website: "https://github.com/Xuxintttt"
-version: "3.0"
+version: "3.0.1"
 date-released: 2026-12-29
 repository-code: "https://github.com/Xuxintttt/hardware-identity-anticheat-study"
 preferred-citation:
@@ -13,5 +13,5 @@ preferred-citation:
   authors:
     - name: "Xuxintttt"
   year: 2026
-  notes: "技术预印本 3.0，未经同行评审"
-  url: "https://github.com/Xuxintttt/hardware-identity-anticheat-study/blob/preprint-v3.0/paper.pdf"
+  notes: "技术预印本 3.0.1，未经同行评审"
+  url: "https://github.com/Xuxintttt/hardware-identity-anticheat-study/blob/preprint-v3.0.1/paper.pdf"

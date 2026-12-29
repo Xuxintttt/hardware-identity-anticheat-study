@@ -26,7 +26,7 @@
 
 ## 在本地重现
 
-从仓库根目录使用 Python 3.10 或以上版本，仅依赖标准库。复测使用 Python 3.12.14。生成文件放在独立的recheck目录，不覆盖本包数据。
+从仓库根目录使用 Python 3.10 或以上版本，仅依赖标准库。复测使用 Python 3.12.14。生成文件放在独立的“recheck”目录，不覆盖本包数据。
 
 ```powershell
 python -B .\research\observation.py .\recheck\counterexamples.csv

@@ -47,10 +47,12 @@ Xuxintttt　·　2026 年 12 月 29 日　·　中文技术预印本，未经同
 
 ## 版本
 
-主版本为第一人称叙事版 [3.0](https://github.com/Xuxintttt/hardware-identity-anticheat-study/tree/preprint-v3.0)。如果想从研究方法直接读起，可参阅此前的[常规论文版 2.1](https://github.com/Xuxintttt/hardware-identity-anticheat-study/tree/preprint-v2.1)。两版使用相同的合成数据和统计口径。
+主版本为第一人称叙事版 [3.0.1](https://github.com/Xuxintttt/hardware-identity-anticheat-study/tree/preprint-v3.0.1)。如果想从研究方法直接读起，可参阅此前的[常规论文版 2.1](https://github.com/Xuxintttt/hardware-identity-anticheat-study/tree/preprint-v2.1)。两版使用相同的合成数据和统计口径。
+
+3.0.1 补齐了 3.0 版复算说明中目录名的引号，并同步了引用版本。两个版本的 PDF、Word、论文正文和数据内容相同。请使用 3.0.1 的完整性清单核对这一版本。
 
 ## 引用
 
-Xuxintttt. 《从八大身份识别码到黑箱反作弊：假如作弊的是我，我怎么知道系统认出了什么？》. 技术预印本 3.0，2026 年 12 月 29 日。[固定版本](https://github.com/Xuxintttt/hardware-identity-anticheat-study/tree/preprint-v3.0)。
+Xuxintttt. 《从八大身份识别码到黑箱反作弊：假如作弊的是我，我怎么知道系统认出了什么？》. 技术预印本 3.0.1，2026 年 12 月 29 日。[固定版本](https://github.com/Xuxintttt/hardware-identity-anticheat-study/tree/preprint-v3.0.1)。
 
 研究使用 OpenAI Codex 辅助资料检索、样本复核、计算、写作和排版。
