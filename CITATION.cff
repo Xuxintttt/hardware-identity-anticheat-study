@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "引用中文技术预印本时请注明版本。对应论文见 paper.pdf。"
+title: "从八大身份识别码到黑箱反作弊"
+authors:
+  - name: "Xuxintttt"
+    website: "https://github.com/Xuxintttt"
+version: "2.1"
+date-released: 2026-12-29
+repository-code: "https://github.com/Xuxintttt/hardware-identity-anticheat-study"
+preferred-citation:
+  type: unpublished
+  title: "从八大身份识别码到黑箱反作弊：设备观测、处罚归因与决策成本"
+  authors:
+    - name: "Xuxintttt"
+  year: 2026
+  notes: "技术预印本 2.1，未经同行评审"
+  url: "https://github.com/Xuxintttt/hardware-identity-anticheat-study/blob/preprint-v2.1/paper.pdf"
