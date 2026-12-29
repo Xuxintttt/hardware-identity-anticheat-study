@@ -1,12 +1,24 @@
 # 从八大身份识别码到黑箱反作弊
 
-**设备观测、处罚归因与决策成本**
+**假如作弊的是我，我怎么知道系统认出了什么？**
 
 Xuxintttt　·　2026 年 12 月 29 日　·　中文技术预印本，未经同行评审
 
 [在线阅读全文](paper.md)　·　[黑白排版 PDF](paper.pdf)　·　[可编辑 Word](paper.docx)　·　[复算说明](methods.md)
 
-游戏中断前发生的最后一次操作，能解释中断原因吗？两个软件读到了相同的编号，能证明同一位玩家正在操作吗？本文从硬件信息的来源出发，考察这两种推断各自缺少的证据。
+这是一场第一人称思想实验。故事里的对局和电脑转售都是假设情节，不是作者的个人经历。
+
+> 我刚被送回大厅，朋友就发来一句话。
+>
+> “什么情况？”
+>
+> “封了。”
+>
+> “封了几天？”
+>
+> 看到第三句，我反倒答不上来了。刚才回得那么快，可我还没看清楚，自己是不能继续这一局，还是已经不能登录这个账号。
+
+我知道故事里的自己在哪一局作弊了。但我手里的软件读数和那条通知，究竟能让我知道多少关于平台决定的事？假设半年后我把这台电脑卖了，下一位玩家又该如何理解同一条提示？
 
 ![设备观测与处置结果的四类证据](figures/evidence.png)
 
@@ -33,8 +45,12 @@ Xuxintttt　·　2026 年 12 月 29 日　·　中文技术预印本，未经同
 - [计算程序](research/)与[合成数据](data/)可离线核对。公开包不含送检程序、硬件驱动、样本指纹、原始日志或个人设备编号。
 - [先前研究：SPD-RW 与 Windows PE](https://github.com/Xuxintttt/spd-windows-winpe-study/tree/preprint-v1.0)提供固定源码版本的逐行解读。
 
+## 版本
+
+主版本为第一人称叙事版 [3.0](https://github.com/Xuxintttt/hardware-identity-anticheat-study/tree/preprint-v3.0)。如果想从研究方法直接读起，可参阅此前的[常规论文版 2.1](https://github.com/Xuxintttt/hardware-identity-anticheat-study/tree/preprint-v2.1)。两版使用相同的合成数据和统计口径。
+
 ## 引用
 
-Xuxintttt. 《从八大身份识别码到黑箱反作弊：设备观测、处罚归因与决策成本》. 技术预印本 2.1，2026 年 12 月 29 日。[固定版本](https://github.com/Xuxintttt/hardware-identity-anticheat-study/tree/preprint-v2.1)。
+Xuxintttt. 《从八大身份识别码到黑箱反作弊：假如作弊的是我，我怎么知道系统认出了什么？》. 技术预印本 3.0，2026 年 12 月 29 日。[固定版本](https://github.com/Xuxintttt/hardware-identity-anticheat-study/tree/preprint-v3.0)。
 
 研究使用 OpenAI Codex 辅助资料检索、样本复核、计算、写作和排版。
